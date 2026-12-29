@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "navigation-wand",
+	"version": "${version}",
+	"name": "Navigation Wand",
+	"description": "Navigate easily around your world. Teleport and pass through walls using a customizable wand.",
+	"authors": ["Matthew"],
+	"contact": {
+		"homepage": "https://github.com/PeakDominance/NavigationWand",
+		"email": "peakdominance1@gmail.com"
+	},
+	"license": "MIT",
+	"icon": "assets/navigation-wand/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["me.peakdominance.navwand.NavigationWand"]
+	}
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
