@@ -107,7 +107,7 @@ public class NavigationWand implements ModInitializer {
 		});
 
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, commandBuildContext) -> {
-			LiteralArgumentBuilder<FabricClientCommandSource> flySpeedCommand = ClientCommands.literal("navwand")
+			LiteralArgumentBuilder<FabricClientCommandSource> navwandCommand = ClientCommands.literal("navwand")
 					.then(ClientCommands.literal("toggle")
 							.executes(NavWandCommand::executeToggle))
 					.then(ClientCommands.literal("item")
@@ -119,7 +119,7 @@ public class NavigationWand implements ModInitializer {
 							.then(ClientCommands.argument("value", IntegerArgumentType.integer(0))
 									.executes(NavWandCommand::executePickRange)));
 
-			dispatcher.register(flySpeedCommand);
+			dispatcher.register(navwandCommand);
 		});
 
 
